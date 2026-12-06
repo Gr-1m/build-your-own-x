@@ -1,5 +1,7 @@
 [![Banner](https://codecrafters.io/images/new-ccgithub-banner.png)](https://codecrafters.io/github-banner)
 
+[**English**](./README.md) | [简体中文](./README_zh.md) | [繁體中文](./README_zh-TW.md)
+
 ## Build your own &lt;insert-technology-here&gt;
 
 This repository is a compilation of well-written, step-by-step guides for re-creating our favorite technologies from scratch.
